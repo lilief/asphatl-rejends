@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Subscribe - Asphalt 9: Rejends</title>
+</head>
+<body>
+    
+    <div class="topnav" id="myTopnav">
+        <img src="/assets/logoasphalt.png" alt="Logo">
+        <a href="/index.html">Home</a>
+        <a href="/views/news.html">News</a>
+        <a href="/views/product.html">Product</a>
+        <a href="/views/event.html">Event</a>
+        <a href="/views/subscribe.html" class="active">Subscribe</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+          <span class="hamburger-icon"></span>
+        </a>
+    </div>
+
+    <section class="subscribe-section">
+        <h2>Subscribe to Our Newsletter</h2>
+        <form name="myForm" onsubmit="return validateForm()">
+            <div class="form-group">
+                <label for="fname">Full Name:</label>
+                <input type="text" id="fname" name="fname" placeholder="Full Name">
+                <span id="fnameError" class="error"></span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email"  placeholder="Email">
+                <span id="emailError" class="error"></span>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob">
+                <span id="dobError" class="error"></span>
+            </div>
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender">
+                    <option value="">Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <span id="genderError" class="error"></span>
+            </div>
+            <div class="form-group">
+                <label for="terms">
+                    <input type="checkbox" id="terms" name="terms"> I agree to the terms and conditions
+                </label>
+                <span id="termsError" class="error"></span>
+            </div>
+            <button type="submit">Subscribe</button>
+        </form>
+        <div id="result"></div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 Gamefolt and RJStudio. All rights reserved.</p>
+        <div class="social-media">
+            <a href="#"><img src="/assets/X.jpg" alt="Twitter"></a>
+            <a href="#"><img src="/assets/ig-removebg-preview.png" alt="Instagram"></a>
+        </div>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html>
